@@ -1,0 +1,36 @@
+{
+  "slug": "bulk-file-renamer-organizer",
+  "product_name": "Zanpath Smart Bulk File Renamer & Organizer",
+  "product_name_zh": "Zanpath 智能文件批量重命名与整理器",
+  "category": "Utilities / Productivity",
+  "version": "1.1.0",
+  "exe_name": "ZanpathBulkRenamer.exe",
+  "exe_size_bytes": 10465904,
+  "exe_size_mb": 9.98,
+  "exe_sha256": "E8DE11ED92FA298B5C7F60894DAE68A69C00DCECFD08827548CF2C9BE3B4264F",
+  "r2_download_url": "https://dl.zanpath.com/tools/bulk-file-renamer-organizer/ZanpathBulkRenamer.exe",
+  "pricing": {
+    "one_time_usd": 19.9,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "bulk-renamer",
+    "file-organizer",
+    "batch-rename",
+    "windows-utility",
+    "windows-portable"
+  ]
+}
